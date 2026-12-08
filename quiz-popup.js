@@ -23,7 +23,7 @@
       event.preventDefault();
       const frame = document.createElement('iframe');
       frame.title = 'Perguntas e resultado do quiz Emovere';
-      frame.src = 'quiz.html?popup=1&v=ajustes' + link.hash;
+      frame.src = 'quiz.html?popup=1&v=resultado' + link.hash;
       dialog.append(frame);
       dialog.showModal();
     });
