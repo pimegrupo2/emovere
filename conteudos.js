@@ -177,7 +177,23 @@ function setupLibrary(){
 }
 
 function para(text,cls){const p=document.createElement('p');p.className=cls;p.textContent=text;return p}
-function openReader(item){$('#reader-type').textContent=item.type+' · '+libraries[item.library].label;$('#content-title').textContent=item.title;$('#reader-desc').textContent=item.desc;
+const shareField = $('#material-url');
+$('#copy-material').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(shareField.value);
+    $('#copy-status').textContent = ' Link copiado.';
+  } catch {
+    shareField.hidden = false;
+    shareField.focus();
+    shareField.select();
+    $('#copy-status').textContent = ' Copie o endereço selecionado.';
+  }
+};
+function openReader(item){
+ shareField.value = new URL(libraryUrl(item.library) + '#' + item.id, location.href).href;
+ shareField.hidden = true;
+ $('#copy-status').textContent = '';
+ $('#reader-type').textContent=item.type+' · '+libraries[item.library].label;$('#content-title').textContent=item.title;$('#reader-desc').textContent=item.desc;
  $('#reader-intro').hidden=!item.intro;$('#reader-intro').textContent=item.intro||'';
  $('#reader-steps').replaceChildren(...item.steps.map(s=>{const li=document.createElement('li');li.textContent=s;return li}));
  const after=[];if(item.example)after.push(para(item.example,'guide-example'));if(item.closing)after.push(para(item.closing,'guide-closing'));if(item.topic==='conversas')after.push(para(E.avisoConversa,'care-note'));after.push(para(E.cuidado,'care-note'));
