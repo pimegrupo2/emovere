@@ -9,7 +9,7 @@
 
 ## Sobre o projeto
 
-A Emovere é um projeto acadêmico do **4º semestre do PIME do Centro Universitário Belas Artes**. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
+A Emovere é um projeto acadêmico do **4º semestre do Centro Universitário Belas Artes**. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
 
 A proposta é oferecer orientação por situações reais, com linguagem acessível e exercícios que cabem na rotina. O projeto é guiado por acessibilidade, acolhimento, praticidade e autonomia.
 
@@ -32,11 +32,15 @@ A proposta é oferecer orientação por situações reais, com linguagem acessí
 | [Muitos prazos, um primeiro passo](https://danfarias.github.io/emovere/conteudos.html?biblioteca=prazos) | Muitos prazos e nenhuma energia |
 | [Depois de um “não”](https://danfarias.github.io/emovere/conteudos.html?biblioteca=incerteza) | Não passou naquela vaga... de novo? |
 
+## Planos e disponibilidade
+
+**Ouro e Platinum são propostas do projeto acadêmico PIM.** Os preços e benefícios mostram como os planos poderiam funcionar se o produto fosse lançado. Assinaturas, mentorias, comunidade e demais serviços fazem parte da simulação. A Emovere oferece somente os conteúdos gratuitos já publicados no site. [Ver a seção de planos](https://danfarias.github.io/emovere/#planos)
+
 ## Equipe e créditos
 
 A equipe de estudantes trabalhou na pesquisa de público, na construção da proposta, na ideação, no planejamento de marketing e comunicação e na jornada de quem usa o site.
 
-| Equipe do PIME |
+| Equipe de estudantes |
 | --- |
 | Daniel Farias |
 | Gabriela Jorge |
@@ -58,7 +62,7 @@ A equipe de estudantes trabalhou na pesquisa de público, na construção da pro
 
 ## Sobre este repositório
 
-O site é feito em **HTML, CSS e JavaScript**, com publicação pelo **GitHub Pages**. O quiz, a biblioteca e os materiais abertos podem ser usados pelo site público. A página também apresenta as propostas de planos Ouro e Platinum. Na versão atual, o formulário é um protótipo e mantém os cadastros apenas no navegador de quem preenche. [Ver os planos apresentados](https://danfarias.github.io/emovere/#planos)
+O site é feito em **HTML, CSS e JavaScript**, com publicação pelo **GitHub Pages**. Na versão atual, o formulário é um protótipo e mantém os cadastros apenas no navegador de quem preenche.
 
 | Onde encontrar | O que contém |
 | --- | --- |

@@ -46,39 +46,8 @@
   const PDF = 'guias/guia-5-passos-organizar-rotina.pdf';
   const PDF_NAME = 'Emovere-Guia-5-Passos-Organizar-Rotina.pdf';
   let lastFocus = null;
-  let context = 'guia';
 
-  const copy = {
-    guia: {
-      eyebrow: 'Guia gratuito · download imediato',
-      title: 'Vai ter uma conversa difícil ou travou nos prazos?',
-      desc: 'Baixe gratuitamente o <strong>Guia Prático de 5 Passos para Organizar sua Rotina</strong> e escolha por onde começar.',
-      cta: 'Quero meu guia grátis'
-    },
-    ouro: {
-      eyebrow: 'Plano Ouro · R$ 19,90/mês',
-      title: 'Assine o plano Ouro.',
-      desc: 'Deixe seus dados e enviamos o link de assinatura do <strong>Ouro</strong>. De presente, você já recebe o <strong>Guia Prático de 5 Passos para Organizar sua Rotina</strong>.',
-      cta: 'Quero assinar e baixar o guia'
-    },
-    platinum: {
-      eyebrow: 'Plano Platinum · R$ 39,90/mês',
-      title: 'Assine o plano Platinum.',
-      desc: 'Deixe seus dados e enviamos o link de assinatura do <strong>Platinum</strong>, com a Comunidade e as mentorias de RH. De presente, você já recebe o <strong>Guia Prático de 5 Passos para Organizar sua Rotina</strong>.',
-      cta: 'Quero assinar e baixar o guia'
-    }
-  };
-
-  function setContext(key) {
-    context = copy[key] ? key : 'guia';
-    const c = copy[context];
-    $('#lead-eyebrow').textContent = c.eyebrow;
-    $('#lead-title').textContent = c.title;
-    $('#lead-desc').innerHTML = c.desc;
-    $('.btn__label', form).textContent = c.cta;
-  }
-
-  function openModal(key = 'guia', auto = false) {
+  function openModal(auto = false) {
     if (!modal.hidden) return;
     lastFocus = document.activeElement;
     const already = store.get('emovere-lead');
@@ -86,7 +55,6 @@
       showSuccess(JSON.parse(already).nome, false);
     } else {
       stepOk.hidden = true; stepForm.hidden = false;
-      setContext(key);
     }
     modal.hidden = false;
     modal.classList.remove('is-closing');
@@ -112,7 +80,7 @@
     setTimeout(done, 240);
   }
 
-  $$('[data-open-lead]').forEach(btn => btn.addEventListener('click', () => openModal(btn.dataset.openLead)));
+  $$('[data-open-lead]').forEach(btn => btn.addEventListener('click', () => openModal()));
   $$('[data-close-lead]', modal).forEach(el => el.addEventListener('click', closeModal));
   document.addEventListener('keydown', e => {
     if (modal.hidden) return;
@@ -129,7 +97,7 @@
   // Gatilho automático: 30 s na página, uma vez por sessão, nunca para quem já baixou
   let autoTimer;
   if (!store.get('emovere-lead') && !store.sget('emovere-popup-shown')) {
-    autoTimer = setTimeout(() => { if ($('#topic-reader').hidden) openModal('guia', true); }, 30000);
+    autoTimer = setTimeout(() => { if ($('#topic-reader').hidden) openModal(true); }, 30000);
   }
 
   /* ---------- Máscara de WhatsApp: (11) 91234-5678 ---------- */
@@ -183,7 +151,7 @@
       nome: rules.name.el.value.trim(),
       email: rules.email.el.value.trim(),
       whatsapp: phone.value.replace(/\D/g, ''),
-      origem: context,
+      origem: 'guia',
       data: new Date().toISOString()
     };
     /* Protótipo: o lead fica salvo no navegador.
@@ -203,9 +171,7 @@
     const first = (nome || 'você').split(' ')[0];
     $('#success-name').textContent = first;
     $('#success-text').textContent = fresh
-      ? (context === 'guia'
-          ? 'Seu guia está liberado. Leia agora aqui no site ou baixe o PDF.'
-          : 'Recebemos seus dados: o link de assinatura chega por e-mail e WhatsApp. Seu guia de presente já está liberado.')
+      ? 'Seu guia está liberado. Leia agora aqui no site ou baixe o PDF.'
       : 'Seu guia continua disponível. Leia aqui no site ou baixe o PDF.';
     $('#success-title').firstChild.textContent = fresh ? 'Pronto, ' : 'Oi de novo, ';
     stepForm.hidden = true;
