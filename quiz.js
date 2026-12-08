@@ -16,7 +16,7 @@ function p(text,cls){const el=document.createElement('p');el.textContent=text;if
 function result(){show('quiz-result');const key=answers[0],t=themes[key],scenario=t.situacoes[Number(answers[1])],intent=Number(answers[3]);
  $('#result-heading').textContent=t.resultado;
  const extra=[`Antes de agir, você pode começar nomeando o que sente e separando fatos de suposições.`,`Para preparar uma conversa, anote o que aconteceu, como isso afetou você e o que gostaria de pedir.`,`Para dar um primeiro passo, escolha uma ação pequena e possível dentro dos seus limites.`][intent];
- $('#result-explanation').textContent=`Você trouxe a situação: “${scenario}”. ${extra} Selecionamos o roteiro de ${t.label} como ponto de partida.`;
+ $('#result-explanation').textContent=`Você trouxe a situação: “${scenario}”. ${extra} Seu ponto de partida é o roteiro “${t.guia}”.`;
  $('#answer-summary').replaceChildren();[t.label,contexts[Number(answers[2])],intentions[intent]].forEach(s=>{const el=document.createElement('span');el.textContent=s;$('#answer-summary').append(el)});
  $('#resource-title').textContent=t.guia;$('#resource-desc').textContent=t.desc;
  $('#download-result').href=`guias/${key}.pdf`;$('#download-result').setAttribute('aria-label',`Baixar PDF: ${t.guia}`);
@@ -35,6 +35,10 @@ function startFromHash(){const key=location.hash.slice(1);if(themes[key]){answer
 const embedded = window.parent !== window && new URLSearchParams(location.search).has('popup');
 if (embedded) {
  document.body.classList.add('quiz-embedded');
+ const shell = document.querySelector('.quiz-shell');
+ new ResizeObserver(() => {
+   window.frameElement.style.height = Math.ceil(shell.getBoundingClientRect().height) + 'px';
+ }).observe(shell);
  document.querySelectorAll('a[href]:not([download])').forEach(link => link.target = '_parent');
  document.addEventListener('keydown', event => {
    if (event.key === 'Escape') parent.document.querySelector('.quiz-popup').close();

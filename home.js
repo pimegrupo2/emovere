@@ -7,9 +7,12 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Remove cadastros da versão anterior quando a página é aberta.
+  try {
+    localStorage.removeItem('emovere-leads');
+    localStorage.removeItem('emovere-lead');
+  } catch {}
   const store = {
-    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
-    set(k, v) { try { localStorage.setItem(k, v); } catch {} },
     sget(k) { try { return sessionStorage.getItem(k); } catch { return null; } },
     sset(k, v) { try { sessionStorage.setItem(k, v); } catch {} }
   };
@@ -50,12 +53,8 @@
   function openModal(auto = false) {
     if (!modal.hidden) return;
     lastFocus = document.activeElement;
-    const already = store.get('emovere-lead');
-    if (already) {               // quem já se cadastrou vai direto ao download
-      showSuccess(JSON.parse(already).nome, false);
-    } else {
-      stepOk.hidden = true; stepForm.hidden = false;
-    }
+    stepOk.hidden = true;
+    stepForm.hidden = false;
     modal.hidden = false;
     modal.classList.remove('is-closing');
     document.body.classList.add('modal-open');
@@ -69,6 +68,13 @@
 
   function closeModal() {
     if (modal.hidden) return;
+    form.reset();
+    for (const rule of Object.values(rules)) {
+      rule.el.closest('.field').classList.remove('is-valid', 'is-invalid');
+      rule.el.removeAttribute('aria-invalid');
+      rule.err.textContent = '';
+    }
+    consentErr.textContent = '';
     const done = () => {
       modal.hidden = true;
       modal.classList.remove('is-closing');
@@ -96,7 +102,7 @@
 
   // Gatilho automático: 30 s na página, uma vez por sessão, nunca para quem já baixou
   let autoTimer;
-  if (!store.get('emovere-lead') && !store.sget('emovere-popup-shown')) {
+  if (!store.sget('emovere-popup-shown')) {
     autoTimer = setTimeout(() => { if ($('#topic-reader').hidden && !document.querySelector('dialog[open]')) openModal(true); }, 30000);
   }
 
@@ -145,43 +151,13 @@
     if (firstBad) { rules[firstBad].el.focus(); return; }
     if (!consentOk) { consent.focus(); return; }
 
-    const btn = $('#lead-submit');
-    btn.classList.add('is-loading');
-    const lead = {
-      nome: rules.name.el.value.trim(),
-      email: rules.email.el.value.trim(),
-      whatsapp: phone.value.replace(/\D/g, ''),
-      origem: 'guia',
-      data: new Date().toISOString()
-    };
-    /* Protótipo: o lead fica salvo no navegador.
-       Para produção, troque este trecho por um fetch() para o seu CRM / RD Station / planilha. */
-    const leads = JSON.parse(store.get('emovere-leads') || '[]');
-    leads.push(lead);
-    store.set('emovere-leads', JSON.stringify(leads));
-    store.set('emovere-lead', JSON.stringify({ nome: lead.nome }));
-
-    setTimeout(() => {
-      btn.classList.remove('is-loading');
-      showSuccess(lead.nome, true);
-    }, 700);
-  });
-
-  function showSuccess(nome, fresh) {
-    const first = (nome || 'você').split(' ')[0];
-    $('#success-name').textContent = first;
-    $('#success-text').textContent = fresh
-      ? 'Seu guia está liberado. Leia agora aqui no site ou baixe o PDF.'
-      : 'Seu guia continua disponível. Leia aqui no site ou baixe o PDF.';
-    $('#success-title').firstChild.textContent = fresh ? 'Pronto, ' : 'Oi de novo, ';
+    form.reset();
     stepForm.hidden = true;
     stepOk.hidden = false;
-    if (fresh) {
-      $('#success-title').focus({ preventScroll: true });
-      download();
-      toast('Guia liberado.');
-    }
-  }
+    $('#success-title').focus({ preventScroll: true });
+    download();
+    toast('Guia liberado.');
+  });
 
   function download() {
     if (window.emovereSave) window.emovereSave(PDF, PDF_NAME);
@@ -210,6 +186,7 @@
     $('#tr-title').textContent = r.title;
     $('#tr-desc').textContent = r.desc;
     $('#tr-steps').replaceChildren(...r.steps.map(t => { const li = document.createElement('li'); li.textContent = t; return li; }));
+    $('#tr-library').href = 'conteudos.html?biblioteca=' + key;
     $('#tr-pdf').href = 'guias/' + key + '.pdf';
     const after = [];
     const para = (t, c) => { const el = document.createElement('p'); el.className = c; el.textContent = t; return el; };

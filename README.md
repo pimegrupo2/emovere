@@ -62,7 +62,7 @@ A equipe de estudantes de Marketing trabalhou na pesquisa de público, na constr
 
 ## Sobre este repositório
 
-O site é feito em **HTML, CSS e JavaScript**, com publicação pelo **GitHub Pages**. Na versão atual, o formulário é um protótipo e mantém os cadastros apenas no navegador de quem preenche.
+O site é feito em **HTML, CSS e JavaScript**, com publicação pelo **GitHub Pages**. O formulário do guia simula uma etapa do projeto acadêmico. Nome, e-mail e WhatsApp não ficam salvos nem são enviados à equipe ou usados para enviar mensagens e publicidade.
 
 | Onde encontrar | O que contém |
 | --- | --- |
