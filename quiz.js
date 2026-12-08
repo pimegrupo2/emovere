@@ -27,9 +27,17 @@ function result(){show('quiz-result');const key=answers[0],t=themes[key],scenari
  const tip=$('#result-extra');if(intent===1&&key!=='conversas'){tip.hidden=false;$('#result-extra-link').href='conteudos.html#ajuda';}else tip.hidden=true;
  const v=t.video,fig=$('#result-video'),vid=$('#result-video-el');const vl=$('#result-video-link');vl.hidden=!(v&&v.link);if(v&&v.link){vl.href=v.link;$('#result-video-link-t').textContent=v.titulo}if(v&&v.src){vid.src=v.src;vid.poster=v.poster;$('#result-video-cap').textContent='Vídeo: '+v.titulo+' · '+v.duracao+'. Tenha papel e caneta por perto.';fig.hidden=false}else{vid.pause();vid.removeAttribute('src');fig.hidden=true}
  $('#inline-guide').hidden=true;$('#read-result').textContent='Ler roteiro ';$('#read-result').setAttribute('aria-expanded','false');focusHeading('#result-heading')}
-$('#begin').onclick=()=>{step=0;render()};$('#back').onclick=()=>{if(step===0){show('quiz-intro');$('#begin').focus()}else{step--;render()}};$('#quiz-form').onsubmit=e=>{e.preventDefault();if(answers[step]===null)return;if(step<3){step++;render()}else result()};$('#read-result').onclick=()=>{const open=$('#inline-guide').hidden;$('#inline-guide').hidden=!open;$('#read-result').textContent=open?'Recolher roteiro ':'Ler roteiro ';$('#read-result').setAttribute('aria-expanded',String(open))};$('#read-result').setAttribute('aria-controls','inline-guide');$('#restart').onclick=()=>{answers=[null,null,null,null];step=0;render()};
+$('#begin').onclick=()=>{step=0;render()};$('#back').onclick=()=>{if(step===0){if(embedded)parent.document.querySelector('.quiz-popup').close();else history.back()}else{step--;render()}};$('#quiz-form').onsubmit=e=>{e.preventDefault();if(answers[step]===null)return;if(step<3){step++;render()}else result()};$('#read-result').onclick=()=>{const open=$('#inline-guide').hidden;$('#inline-guide').hidden=!open;$('#read-result').textContent=open?'Recolher roteiro ':'Ler roteiro ';$('#read-result').setAttribute('aria-expanded',String(open))};$('#read-result').setAttribute('aria-controls','inline-guide');$('#restart').onclick=()=>{answers=[null,null,null,null];step=0;render()};
 $('#result-care').textContent=E.cuidado;
 
 /* Vindo da prévia da página inicial (quiz.html#prazos): a primeira resposta já vem marcada */
 function startFromHash(){const key=location.hash.slice(1);if(themes[key]){answers=[key,null,null,null];step=1;render()}}
-startFromHash();addEventListener('hashchange',startFromHash);
+const embedded = window.parent !== window && new URLSearchParams(location.search).has('popup');
+if (embedded) {
+ document.body.classList.add('quiz-embedded');
+ document.querySelectorAll('a[href]:not([download])').forEach(link => link.target = '_parent');
+ document.addEventListener('keydown', event => {
+   if (event.key === 'Escape') parent.document.querySelector('.quiz-popup').close();
+ });
+}
+render();startFromHash();addEventListener('hashchange',startFromHash);

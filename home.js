@@ -18,10 +18,10 @@
   const navLinks = $$('.site-nav a[href^="#"]');
   if ('IntersectionObserver' in window) {
     const spy = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        navLinks.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id));
-      });
+      for (const entry of entries) {
+        const link = navLinks.find(link => link.hash === '#' + entry.target.id);
+        link?.classList.toggle('is-active', entry.isIntersecting);
+      }
     }, { rootMargin: '-45% 0px -50% 0px' });
     navLinks.forEach(a => { const t = $(a.getAttribute('href')); if (t) spy.observe(t); });
   }
@@ -97,7 +97,7 @@
   // Gatilho automático: 30 s na página, uma vez por sessão, nunca para quem já baixou
   let autoTimer;
   if (!store.get('emovere-lead') && !store.sget('emovere-popup-shown')) {
-    autoTimer = setTimeout(() => { if ($('#topic-reader').hidden) openModal(true); }, 30000);
+    autoTimer = setTimeout(() => { if ($('#topic-reader').hidden && !document.querySelector('dialog[open]')) openModal(true); }, 30000);
   }
 
   /* ---------- Máscara de WhatsApp: (11) 91234-5678 ---------- */
