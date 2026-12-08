@@ -9,7 +9,7 @@
 
 ## Sobre o projeto
 
-A Emovere é um projeto acadêmico do **4º semestre do Centro Universitário Belas Artes**. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
+A Emovere foi desenvolvida no **Projeto Integrador Multidisciplinar Extensionista (PIME)**, no 4º semestre do Centro Universitário Belas Artes. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
 
 A proposta é oferecer orientação por situações reais, com linguagem acessível e exercícios que cabem na rotina. O projeto é guiado por acessibilidade, acolhimento, praticidade e autonomia.
 
@@ -34,7 +34,7 @@ A proposta é oferecer orientação por situações reais, com linguagem acessí
 
 ## Planos e disponibilidade
 
-**Ouro e Platinum são propostas do projeto acadêmico PIM.** Os preços e benefícios mostram como os planos poderiam funcionar se o produto fosse lançado. Assinaturas, mentorias, comunidade e demais serviços fazem parte da simulação. A Emovere oferece somente os conteúdos gratuitos já publicados no site. [Ver a seção de planos](https://danfarias.github.io/emovere/#planos)
+**Ouro e Platinum são propostas acadêmicas do PIME.** Os preços e benefícios mostram como os planos poderiam funcionar se o produto fosse lançado. Assinaturas, mentorias, comunidade e demais serviços fazem parte da simulação. A Emovere oferece somente os conteúdos gratuitos já publicados no site. [Ver a seção de planos](https://danfarias.github.io/emovere/#planos)
 
 ## Equipe e créditos
 
