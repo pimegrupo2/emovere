@@ -36,7 +36,7 @@ html:has(.site-header){scroll-padding-top:calc(var(--header-h) + 8px)}
 .site-nav{display:flex;gap:26px;margin-left:auto}
 .site-nav a{position:relative;font-size:14px;font-weight:700;color:var(--blue);padding:8px 0}
 .site-nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
-.site-nav a:hover::after,.site-nav a.is-active::after{transform:scaleX(1)}
+.site-nav a:hover::after,.site-nav a.is-active::after,.site-nav a[aria-current="page"]::after{transform:scaleX(1)}
 .site-header__actions{display:flex;align-items:center;gap:14px}
 .site-header__cta{box-shadow:3px 3px 0 var(--bshadow)}
 
