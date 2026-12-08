@@ -463,3 +463,5 @@ body.modal-open{overflow:hidden}
   .home .hero{min-height:auto;padding-top:28px}
   .home .hero__scroll{display:none}
 }
+
+.home #time{scroll-margin-top:2px}
