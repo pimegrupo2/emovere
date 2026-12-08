@@ -9,7 +9,7 @@
 
 ## Sobre o projeto
 
-A Emovere foi desenvolvida no **Projeto Integrador Multidisciplinar Extensionista (PIME)**, no 4º semestre do Centro Universitário Belas Artes. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
+A Emovere foi desenvolvida no **Projeto Integrador Multidisciplinar Extensionista (PIME)**, no 4º semestre do curso de Marketing, no Centro Universitário Belas Artes. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
 
 A proposta é oferecer orientação por situações reais, com linguagem acessível e exercícios que cabem na rotina. O projeto é guiado por acessibilidade, acolhimento, praticidade e autonomia.
 
@@ -38,7 +38,7 @@ A proposta é oferecer orientação por situações reais, com linguagem acessí
 
 ## Equipe e créditos
 
-A equipe de estudantes trabalhou na pesquisa de público, na construção da proposta, na ideação, no planejamento de marketing e comunicação e na jornada de quem usa o site.
+A equipe de estudantes de Marketing trabalhou na pesquisa de público, na construção da proposta, na ideação, no planejamento de marketing e comunicação e na jornada de quem usa o site.
 
 | Equipe de estudantes |
 | --- |
