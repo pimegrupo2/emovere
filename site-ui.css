@@ -57,10 +57,10 @@ html:has(.site-header){scroll-padding-top:calc(var(--header-h) + 8px)}
   .site-header__cta{padding:9px 12px;font-size:12px}
 }
 
-.site-header .theme-toggle{position:absolute;right:8px;top:12px;width:30px;height:30px;min-width:30px;min-height:30px;padding:6px}
+.site-header .theme-toggle{position:absolute;right:18px;top:12px;width:30px;height:30px;min-width:30px;min-height:30px;padding:6px}
 .site-header .theme-toggle svg{width:15px;height:15px}
 .site-header__actions{margin-right:38px}
-@media(max-width:640px){.site-header__actions{margin-right:26px}}
+@media(max-width:640px){.site-header__actions{margin-right:36px}}
 .quiz-popup{position:fixed;inset:0;margin:auto;padding:42px 0 0;width:min(690px,94vw);max-width:94vw;border:1px solid var(--surface-outline);border-radius:20px;background:var(--page);color:var(--blue);overflow:hidden}
 .quiz-popup::backdrop{background:rgba(11,28,45,.65)}
 .quiz-popup iframe{display:block;width:100%;height:min(560px,calc(90svh - 48px));border:0}
