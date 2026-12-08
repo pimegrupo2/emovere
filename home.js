@@ -18,10 +18,10 @@
   const navLinks = $$('.site-nav a[href^="#"]');
   if ('IntersectionObserver' in window) {
     const spy = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        const link = navLinks.find(link => link.hash === '#' + entry.target.id);
-        link?.classList.toggle('is-active', entry.isIntersecting);
-      }
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        navLinks.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id));
+      });
     }, { rootMargin: '-45% 0px -50% 0px' });
     navLinks.forEach(a => { const t = $(a.getAttribute('href')); if (t) spy.observe(t); });
   }
