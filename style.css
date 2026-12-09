@@ -94,9 +94,7 @@ body,.inner-page,.partners{background:var(--page)}
 .meet-team{gap:16px;margin-top:30px;text-align:center}.meet-team .action{width:100%}
 }
 @media(max-width:360px){.home-header .home-brand-target,.page-header .wordmark{font-size:21px}.home-header .top-nav,.page-header .top-nav{gap:8px}.theme-toggle{width:30px;height:30px}.home-header,.page-header{padding-left:12px;padding-right:12px}}
-.catalog-hero::after{content:"";position:absolute;right:-30px;top:24px;width:88px;height:88px;border:1px solid var(--surface-outline);border-radius:5px;z-index:-1;pointer-events:none}
 @media(max-width:950px){.topic-filters{grid-template-columns:repeat(3,minmax(0,1fr))}.topic-square{min-width:0;overflow-wrap:anywhere}}
-@media(max-width:600px){.catalog-hero::after{right:-15px;top:110px;width:46px;height:46px;opacity:.5}}
 
 /* Visual audit: hierarchy by function, not position in the catalog. */
 .content-card,.content-card:nth-child(3n+2){background:var(--panel);border-top-color:var(--blue)}
