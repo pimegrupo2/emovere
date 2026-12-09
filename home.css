@@ -465,3 +465,5 @@ body.modal-open{overflow:hidden}
 }
 
 .home #time{scroll-margin-top:2px}
+
+.home #time .consultant{box-shadow:none}
