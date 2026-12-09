@@ -9,7 +9,7 @@
 
 ## Sobre o projeto
 
-A Emovere foi desenvolvida no **Projeto Integrador Multidisciplinar Extensionista (PIME)**, no 4º semestre do curso de Marketing, no Centro Universitário Belas Artes. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
+A Emovere foi desenvolvida no **Projeto Integrador Multidisciplinar Extensionista (PIME)**, no 4º semestre do curso de Marketing, no Centro Universitário Belas Artes de São Paulo. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
 
 A proposta é oferecer orientação por situações reais, com linguagem acessível e exercícios que cabem na rotina. O projeto é guiado por acessibilidade, acolhimento, praticidade e autonomia.
 
@@ -49,8 +49,8 @@ A equipe de estudantes de Marketing trabalhou na pesquisa de público, na constr
 | Vitória Ide |
 
 - **Professor Ricardo** — orientação acadêmica e apoio na monitoria do projeto.
-- **Diogo Calazans** — psicólogo (CRP 06/90192), professor da Belas Artes e consultor técnico dos conteúdos educativos.
-- **Centro Universitário Belas Artes** — instituição de ensino onde o projeto foi desenvolvido.
+- **Diogo Calazans** — psicólogo (CRP 06/90192), professor do Centro Universitário Belas Artes de São Paulo e consultor técnico dos conteúdos educativos.
+- **Centro Universitário Belas Artes de São Paulo** — instituição de ensino onde o projeto foi desenvolvido.
 
 [Conhecer a equipe no site](https://pimegrupo2.github.io/emovere/#time)
 
