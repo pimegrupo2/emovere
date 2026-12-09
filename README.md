@@ -43,8 +43,8 @@ A equipe de estudantes de Marketing trabalhou na pesquisa de público, na constr
 | Equipe de estudantes |
 | --- |
 | Daniel Farias |
-| Gabriela Jorge |
-| Giulia Reis |
+| Gabriella Jorge |
+| Giulia Cavinato |
 | Giovanna Lima |
 | Vitória Ide |
 
