@@ -49,7 +49,7 @@ A equipe de estudantes de Marketing trabalhou na pesquisa de público, na constr
 | Vitória Ide |
 
 - **Professor Ricardo** — orientação acadêmica e apoio na monitoria do projeto.
-- **Diogo de Lima e Calazans** — psicólogo (CRP 06/90192), professor da Belas Artes e consultor técnico dos conteúdos educativos.
+- **Diogo Calazans** — psicólogo (CRP 06/90192), professor da Belas Artes e consultor técnico dos conteúdos educativos.
 - **Centro Universitário Belas Artes** — instituição de ensino onde o projeto foi desenvolvido.
 
 [Conhecer a equipe no site](https://pimegrupo2.github.io/emovere/#time)
