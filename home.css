@@ -477,5 +477,7 @@ body.modal-open{overflow:hidden}
 .team-contacts{display:flex;flex-wrap:wrap;gap:8px 20px;padding:0;list-style:none}
 .team-contacts a{text-decoration:underline;text-underline-offset:3px}
 
-#time .person{--tile:#D9E8F3;--tile-ink:#234E70;border:1px solid var(--surface-outline)}
-[data-theme=dark] #time .person{--tile:#355B79;--tile-ink:#F3F7FA}
+#time :is(.person,.consultant){--tile:#D9E8F3;--tile-ink:#234E70;border:1px solid var(--surface-outline)}
+[data-theme=dark] #time :is(.person,.consultant){--tile:#355B79;--tile-ink:#F3F7FA}
+
+.home #time .consultant{background-color:var(--tile)}
