@@ -466,7 +466,7 @@ body.modal-open{overflow:hidden}
 
 .home #time{scroll-margin-top:10px}
 
-.home #time .consultant{box-shadow:none;padding:18px;gap:14px}
+.home #time .consultant{padding:18px;gap:14px}
 .home #time .consultant .person-caption{margin-bottom:8px}
 
 #time :is(.person,.consultant){position:relative}
@@ -476,3 +476,6 @@ body.modal-open{overflow:hidden}
 #time :is(.person,.consultant):focus-within{outline:3px solid var(--blue);outline-offset:3px}
 .team-contacts{display:flex;flex-wrap:wrap;gap:8px 20px;padding:0;list-style:none}
 .team-contacts a{text-decoration:underline;text-underline-offset:3px}
+
+#time .person{--tile:#D9E8F3;--tile-ink:#234E70;border:1px solid var(--surface-outline)}
+[data-theme=dark] #time .person{--tile:#355B79;--tile-ink:#F3F7FA}
