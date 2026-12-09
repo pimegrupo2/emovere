@@ -467,3 +467,11 @@ body.modal-open{overflow:hidden}
 .home #time{scroll-margin-top:2px}
 
 .home #time .consultant{box-shadow:none}
+
+#time :is(.person,.consultant){position:relative}
+#time .team-profile{color:inherit;text-decoration:none}
+#time .team-profile::after{content:"";position:absolute;inset:0;border-radius:inherit}
+#time .team-profile:hover,#time .team-profile:focus-visible{text-decoration:underline}
+#time :is(.person,.consultant):focus-within{outline:3px solid var(--blue);outline-offset:3px}
+.team-contacts{display:flex;flex-wrap:wrap;gap:8px 20px;padding:0;list-style:none}
+.team-contacts a{text-decoration:underline;text-underline-offset:3px}
