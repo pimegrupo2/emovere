@@ -72,12 +72,4 @@ O site é feito em **HTML, CSS e JavaScript**, com publicação pelo **GitHub Pa
 | [`temas.js`](./temas.js) | Textos e dados compartilhados entre as páginas |
 | [`guias/`](./guias) e [`videos/`](./videos) | PDFs, vídeos e capas |
 
-Para abrir uma cópia local, execute na pasta do repositório:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois, abra [localhost:8000](http://localhost:8000).
-
 <p align="center"><strong>Um passo de cada vez.</strong></p>
