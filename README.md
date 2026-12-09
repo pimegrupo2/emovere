@@ -2,7 +2,7 @@
   <h1>Emovere.</h1>
   <p><strong>Emoções de hoje, habilidades para sempre.</strong></p>
   <p>Educação socioemocional aplicada à vida real</p>
-  <a href="https://danfarias.github.io/emovere/">
+  <a href="https://pimegrupo2.github.io/emovere/">
     <img src="./img/acessar-site.png" width="278" height="64" alt="Acessar o site da Emovere">
   </a>
 </div>
@@ -15,10 +15,10 @@ A proposta é oferecer orientação por situações reais, com linguagem acessí
 
 ## O que você encontra no site
 
-- **Quiz de 4 perguntas.** Em cerca de dois minutos, indica um roteiro de acordo com o que você está vivendo. [Fazer o quiz](https://danfarias.github.io/emovere/quiz.html)
-- **Biblioteca com 26 materiais.** Exercícios, reflexões, checklists, roteiros e PDFs que você pode explorar por busca, tema e formato. [Explorar os conteúdos](https://danfarias.github.io/emovere/conteudos.html)
+- **Quiz de 4 perguntas.** Em cerca de dois minutos, indica um roteiro de acordo com o que você está vivendo. [Fazer o quiz](https://pimegrupo2.github.io/emovere/quiz.html)
+- **Biblioteca com 26 materiais.** Exercícios, reflexões, checklists, roteiros e PDFs que você pode explorar por busca, tema e formato. [Explorar os conteúdos](https://pimegrupo2.github.io/emovere/conteudos.html)
 - **Cinco vídeos curtos e cinco roteiros em PDF.** Cada biblioteca reúne um vídeo com roteiro escrito e materiais relacionados para você explorar no seu ritmo.
-- **Guia de 5 Passos para Organizar a Rotina.** Inclui exercícios de priorização, um modelo de mensagem para negociar prazos e um roteiro para abrir uma conversa difícil. [Ler o guia](https://danfarias.github.io/emovere/guia.html)
+- **Guia de 5 Passos para Organizar a Rotina.** Inclui exercícios de priorização, um modelo de mensagem para negociar prazos e um roteiro para abrir uma conversa difícil. [Ler o guia](https://pimegrupo2.github.io/emovere/guia.html)
 
 > A Emovere oferece educação socioemocional. Os materiais não substituem atendimento psicológico ou acompanhamento profissional.
 
@@ -26,15 +26,15 @@ A proposta é oferecer orientação por situações reais, com linguagem acessí
 
 | Biblioteca | Vídeo |
 | --- | --- |
-| [Quando parece que você precisa decidir agora](https://danfarias.github.io/emovere/conteudos.html?biblioteca=decisoes) | Decidir com medo de errar |
-| [Depois de uma discussão, por onde começar?](https://danfarias.github.io/emovere/conteudos.html?biblioteca=conversas) | A conversa difícil que está sendo adiada |
-| [O nervosismo na hora de falar](https://danfarias.github.io/emovere/conteudos.html?biblioteca=apresentar) | Saber o que dizer e travar na hora |
-| [Muitos prazos, um primeiro passo](https://danfarias.github.io/emovere/conteudos.html?biblioteca=prazos) | Muitos prazos e nenhuma energia |
-| [Depois de um “não”](https://danfarias.github.io/emovere/conteudos.html?biblioteca=incerteza) | Não passou naquela vaga... de novo? |
+| [Quando parece que você precisa decidir agora](https://pimegrupo2.github.io/emovere/conteudos.html?biblioteca=decisoes) | Decidir com medo de errar |
+| [Depois de uma discussão, por onde começar?](https://pimegrupo2.github.io/emovere/conteudos.html?biblioteca=conversas) | A conversa difícil que está sendo adiada |
+| [O nervosismo na hora de falar](https://pimegrupo2.github.io/emovere/conteudos.html?biblioteca=apresentar) | Saber o que dizer e travar na hora |
+| [Muitos prazos, um primeiro passo](https://pimegrupo2.github.io/emovere/conteudos.html?biblioteca=prazos) | Muitos prazos e nenhuma energia |
+| [Depois de um “não”](https://pimegrupo2.github.io/emovere/conteudos.html?biblioteca=incerteza) | Não passou naquela vaga... de novo? |
 
 ## Planos e disponibilidade
 
-**Ouro e Platinum são propostas acadêmicas do PIME.** Os preços e benefícios mostram como os planos poderiam funcionar se o produto fosse lançado. Assinaturas, mentorias, comunidade e demais serviços fazem parte da simulação. A Emovere oferece somente os conteúdos gratuitos já publicados no site. [Ver a seção de planos](https://danfarias.github.io/emovere/#planos)
+**Ouro e Platinum são propostas acadêmicas do PIME.** Os preços e benefícios mostram como os planos poderiam funcionar se o produto fosse lançado. Assinaturas, mentorias, comunidade e demais serviços fazem parte da simulação. A Emovere oferece somente os conteúdos gratuitos já publicados no site. [Ver a seção de planos](https://pimegrupo2.github.io/emovere/#planos)
 
 ## Equipe e créditos
 
@@ -52,7 +52,7 @@ A equipe de estudantes de Marketing trabalhou na pesquisa de público, na constr
 - **Diogo de Lima e Calazans** — psicólogo (CRP 06/90192), professor da Belas Artes e consultor técnico dos conteúdos educativos.
 - **Centro Universitário Belas Artes** — instituição de ensino onde o projeto foi desenvolvido.
 
-[Conhecer a equipe no site](https://danfarias.github.io/emovere/#time)
+[Conhecer a equipe no site](https://pimegrupo2.github.io/emovere/#time)
 
 ## Referências da apresentação acadêmica
 
