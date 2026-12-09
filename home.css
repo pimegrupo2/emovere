@@ -301,8 +301,8 @@ body.modal-open{overflow:hidden}
   .team-story>.consultant{margin-top:auto}
   .team-layout>.people{align-self:end}
 }
-.home .team-story h2{margin:4px 0 24px}
-.home .team-story>p{margin-bottom:18px}
+.home .team-story h2{margin:4px 0 14px}
+.home .team-story>p{margin-bottom:12px;line-height:1.65}
 .home .person h3{margin:16px 0 6px}
 
 /* ---------- Responsivo ---------- */
@@ -464,9 +464,10 @@ body.modal-open{overflow:hidden}
   .home .hero__scroll{display:none}
 }
 
-.home #time{scroll-margin-top:2px}
+.home #time{scroll-margin-top:10px}
 
-.home #time .consultant{box-shadow:none}
+.home #time .consultant{box-shadow:none;padding:18px;gap:14px}
+.home #time .consultant .person-caption{margin-bottom:8px}
 
 #time :is(.person,.consultant){position:relative}
 #time .team-profile{color:inherit;text-decoration:none}
