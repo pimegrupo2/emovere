@@ -3,7 +3,7 @@
   <p><strong>Emoções de hoje, habilidades para sempre.</strong></p>
   <p>Educação socioemocional aplicada à vida real</p>
   <a href="https://pimegrupo2.github.io/emovere/">
-    <img src="./img/acessar-site.png" width="278" height="64" alt="Acessar o site da Emovere">
+    <img src="https://pimegrupo2.github.io/emovere/img/acessar-site.png" width="278" height="64" alt="Acessar o site da Emovere">
   </a>
 </div>
 
