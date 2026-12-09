@@ -79,3 +79,18 @@ button,input{font:inherit}button,a,input,summary{-webkit-tap-highlight-color:tra
 @media(max-width:600px){
   .catalog-page .topic-square{min-height:120px;font-size:14px;padding:14px}
 }
+
+/* Marcas editoriais das bibliotecas */
+.catalog-library{position:relative}
+.catalog-library > h3::before{
+  content:"";display:block;width:28px;height:3px;margin-bottom:9px;
+  border-radius:2px;background:var(--yellow)
+}
+@media(min-width:1400px){
+  .catalog-library::after{
+    content:"";position:absolute;top:64px;left:calc(100% + 34px);
+    width:46px;height:42px;pointer-events:none;opacity:.35;
+    background:radial-gradient(circle,var(--blue) 1.3px,transparent 1.5px) 0 0/9px 9px
+  }
+  .catalog-library:nth-child(even)::after{left:auto;right:calc(100% + 34px)}
+}
