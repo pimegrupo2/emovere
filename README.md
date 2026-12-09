@@ -3,13 +3,13 @@
   <p><strong>Emoções de hoje, habilidades para sempre.</strong></p>
   <p>Educação socioemocional aplicada à vida real</p>
   <a href="https://pimegrupo2.github.io/emovere/">
-    <img src="https://pimegrupo2.github.io/emovere/img/acessar-site.png" width="278" height="64" alt="Acessar o site da Emovere">
+    <img src="./img/acessar-site.png" width="278" height="64" alt="Acessar o site da Emovere">
   </a>
 </div>
 
 ## Sobre o projeto
 
-A Emovere foi desenvolvida no **Projeto Integrador Multidisciplinar Extensionista (PIME)**, no 4º semestre do curso de Marketing, no Centro Universitário Belas Artes. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
+A Emovere foi desenvolvida no **Projeto Integrador Multidisciplinar Extensionista (PIME)**, no 4º semestre do curso de Marketing, no Centro Universitário Belas Artes de São Paulo. Nasceu para ajudar jovens a reconhecer o que sentem, refletir sobre suas reações e encontrar um próximo passo diante de situações da faculdade, do estágio, do trabalho e das relações pessoais.
 
 A proposta é oferecer orientação por situações reais, com linguagem acessível e exercícios que cabem na rotina. O projeto é guiado por acessibilidade, acolhimento, praticidade e autonomia.
 
@@ -49,8 +49,8 @@ A equipe de estudantes de Marketing trabalhou na pesquisa de público, na constr
 | Vitória Ide |
 
 - **Professor Ricardo** — orientação acadêmica e apoio na monitoria do projeto.
-- **Diogo Calazans** — psicólogo (CRP 06/90192), professor da Belas Artes e consultor técnico dos conteúdos educativos.
-- **Centro Universitário Belas Artes** — instituição de ensino onde o projeto foi desenvolvido.
+- **Diogo Calazans** — psicólogo (CRP 06/90192), professor do Centro Universitário Belas Artes de São Paulo e consultor técnico dos conteúdos educativos.
+- **Centro Universitário Belas Artes de São Paulo** — instituição de ensino onde o projeto foi desenvolvido.
 
 [Conhecer a equipe no site](https://pimegrupo2.github.io/emovere/#time)
 
@@ -63,5 +63,13 @@ A equipe de estudantes de Marketing trabalhou na pesquisa de público, na constr
 ## Sobre este repositório
 
 O site é feito em **HTML, CSS e JavaScript**, com publicação pelo **GitHub Pages**. O formulário do guia simula uma etapa do projeto acadêmico. Nome, e-mail e WhatsApp não ficam salvos nem são enviados à equipe ou usados para enviar mensagens e publicidade.
+
+| Onde encontrar | O que contém |
+| --- | --- |
+| [`index.html`](./index.html) | Página inicial, equipe e planos |
+| [`conteudos.html`](./conteudos.html) e [`conteudos.js`](./conteudos.js) | Biblioteca, busca, filtros e leitor |
+| [`quiz.html`](./quiz.html) e [`quiz.js`](./quiz.js) | Quiz e indicação de roteiro |
+| [`temas.js`](./temas.js) | Textos e dados compartilhados entre as páginas |
+| [`guias/`](./guias) e [`videos/`](./videos) | PDFs, vídeos e capas |
 
 <p align="center"><strong>Um passo de cada vez.</strong></p>
